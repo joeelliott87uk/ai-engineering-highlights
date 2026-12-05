@@ -1,0 +1,127 @@
+{
+  "source_repository": "ai-research (private)",
+  "source_commit": "1d1fdc07298ae311800c3c63668c0e6a7780175d",
+  "editing": "Selected function/class bodies retained. Module headers and imports trimmed; geometry constants copied. Tests and explanations added for this public collection.",
+  "extracts": [
+    {
+      "file": "highlights/optimizer_offload.py",
+      "source": "scotgen-lab/scotgen/train.py",
+      "symbol": "parameter_groups",
+      "start_line": 298,
+      "end_line": 307,
+      "source_file_sha256": "6229171450687739386b6f3950dc526de1cb99cdb48d11b6e7440eafe5385392"
+    },
+    {
+      "file": "highlights/optimizer_offload.py",
+      "source": "scotgen-lab/scotgen/train.py",
+      "symbol": "CPUOffloadedAdamW",
+      "start_line": 367,
+      "end_line": 456,
+      "source_file_sha256": "6229171450687739386b6f3950dc526de1cb99cdb48d11b6e7440eafe5385392"
+    },
+    {
+      "file": "highlights/cache_validation.py",
+      "source": "scotgen-lab/scotgen/model_cache.py",
+      "symbol": "CacheError",
+      "start_line": 34,
+      "end_line": 37,
+      "source_file_sha256": "c7964bac45ea771d7167f23b948a4420e4ba99047f929645d345b8818f9da3ce"
+    },
+    {
+      "file": "highlights/cache_validation.py",
+      "source": "scotgen-lab/scotgen/model_cache.py",
+      "symbol": "filename",
+      "start_line": 218,
+      "end_line": 223,
+      "source_file_sha256": "c7964bac45ea771d7167f23b948a4420e4ba99047f929645d345b8818f9da3ce"
+    },
+    {
+      "file": "highlights/cache_validation.py",
+      "source": "scotgen-lab/scotgen/model_cache.py",
+      "symbol": "inference_files",
+      "start_line": 226,
+      "end_line": 241,
+      "source_file_sha256": "c7964bac45ea771d7167f23b948a4420e4ba99047f929645d345b8818f9da3ce"
+    },
+    {
+      "file": "highlights/cache_validation.py",
+      "source": "scotgen-lab/scotgen/model_cache.py",
+      "symbol": "verify_snapshot",
+      "start_line": 244,
+      "end_line": 275,
+      "source_file_sha256": "c7964bac45ea771d7167f23b948a4420e4ba99047f929645d345b8818f9da3ce"
+    },
+    {
+      "file": "highlights/geometry.py",
+      "source": "scotgen-lab/scotgen/geometry.py",
+      "symbol": "Unsupported",
+      "start_line": 34,
+      "end_line": 35,
+      "source_file_sha256": "13d75b1fa5166647d4bff310604e6db89db23ce24b2a47509e4bc84ba0839ea9"
+    },
+    {
+      "file": "highlights/geometry.py",
+      "source": "scotgen-lab/scotgen/geometry.py",
+      "symbol": "resolve",
+      "start_line": 38,
+      "end_line": 65,
+      "source_file_sha256": "13d75b1fa5166647d4bff310604e6db89db23ce24b2a47509e4bc84ba0839ea9"
+    },
+    {
+      "file": "highlights/geometry.py",
+      "source": "scotgen-lab/scotgen/geometry.py",
+      "symbol": "checked",
+      "start_line": 68,
+      "end_line": 82,
+      "source_file_sha256": "13d75b1fa5166647d4bff310604e6db89db23ce24b2a47509e4bc84ba0839ea9"
+    },
+    {
+      "file": "highlights/geometry.py",
+      "source": "scotgen-lab/scotgen/geometry.py",
+      "symbol": "self_test",
+      "start_line": 85,
+      "end_line": 115,
+      "source_file_sha256": "13d75b1fa5166647d4bff310604e6db89db23ce24b2a47509e4bc84ba0839ea9"
+    },
+    {
+      "file": "excerpts/training_profiler.py",
+      "source": "scotgen-lab/scotgen/measure.py",
+      "symbol": "sync",
+      "start_line": 323,
+      "end_line": 331,
+      "source_file_sha256": "d1e4f1eda30c1e860830b31648a121644a01fca761898e31ba9aef7ce963e4d7"
+    },
+    {
+      "file": "excerpts/training_profiler.py",
+      "source": "scotgen-lab/scotgen/measure.py",
+      "symbol": "measure_tier",
+      "start_line": 334,
+      "end_line": 365,
+      "source_file_sha256": "d1e4f1eda30c1e860830b31648a121644a01fca761898e31ba9aef7ce963e4d7"
+    },
+    {
+      "file": "excerpts/training_profiler.py",
+      "source": "scotgen-lab/scotgen/measure.py",
+      "symbol": "run_trainer",
+      "start_line": 404,
+      "end_line": 433,
+      "source_file_sha256": "d1e4f1eda30c1e860830b31648a121644a01fca761898e31ba9aef7ce963e4d7"
+    },
+    {
+      "file": "excerpts/batch_results.py",
+      "source": "scotgen-lab/lab/api/app/batch_captions.py",
+      "symbol": "import_line",
+      "start_line": 264,
+      "end_line": 300,
+      "source_file_sha256": "2b0677fb78aa78291fd87b3432a6770320a504771d77771b560ea843b6e7fd1b"
+    },
+    {
+      "file": "excerpts/batch_results.py",
+      "source": "scotgen-lab/lab/api/app/batch_captions.py",
+      "symbol": "collect",
+      "start_line": 303,
+      "end_line": 320,
+      "source_file_sha256": "2b0677fb78aa78291fd87b3432a6770320a504771d77771b560ea843b6e7fd1b"
+    }
+  ]
+}
